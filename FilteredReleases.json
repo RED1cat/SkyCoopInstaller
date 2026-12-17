@@ -39,7 +39,7 @@
                 "dependencies": [
                     {
                         "name": "ModSettings",
-                        "url": "https://github.com/DigitalzombieTLD/ModSettings/releases/download/v2.2.5/ModSettings.dll",
+                        "url": "https://github.com/RED1cat/ModSettings/releases/download/v2.2.7/ModSettings.dll",
                         "path": "Mods",
 						"source": "Github"
                     },
